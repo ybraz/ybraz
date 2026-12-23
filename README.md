@@ -8,10 +8,13 @@
 
 The breadth is the point, not an accident. Security architecture that actually holds gets written by someone who has owned each layer it has to stitch together.
 
+Today I am responsible for security architecture: I advise projects and write the standards other teams reuse. Most of what lands on my desk now involves AI agents, MCP and non-human identities.
+
 **Working thesis:** as security operations get automated by AI, value migrates toward architecture, judgment, and the strategic communication of risk — the three things no pipeline replaces.
 
 ## What I work on
 
+- **AI agent & MCP security** — agent identity · delegation through token exchange (OAuth 2.0) · authorization as code · prompt injection containment · risk in agent-driven journeys
 - **Architecture & governance** — reference architectures · threat modeling (STRIDE) · Zero Trust (NIST 800-207) · ISO 27001 · NIST CSF · MITRE ATT&CK · arc42 · ATAM
 - **Cloud security** — AWS · Azure · GCP · OCI · Huawei Cloud · secure landing zones · CSPM · CIEM · SCPs · multicloud governance
 - **Identity & access** — IAM · non-human identity (NHI) governance · least privilege · permission boundaries · OIDC / OAuth 2.0 · workload identity (SPIFFE/SPIRE)
@@ -21,7 +24,10 @@ The breadth is the point, not an accident. Security architecture that actually h
 
 ## Selected work
 
-- Lead the squad behind a **centralized cloud IAM governance platform** over a multi-account AWS estate: squads create their own roles and policies through Terraform, with automatic deny-policy enforcement and Access Analyzer validation — manual approval replaced by preventive control in code.
+- Authored a **reference architecture and blueprint for agent identities**, and define the security requirements for AI agents and MCP servers: the agent acts on someone's behalf without inheriting too much power.
+- Structured a **taxonomy linking reference architecture, standard, requirement and baseline**, validated in the pipeline, so every rule has a verifiable origin.
+- Built a **skill that brings security standards to coding agents**, and mentor security architects.
+- Led the squad behind a **centralized cloud IAM governance platform** over a multi-account AWS estate: squads create their own roles and policies through Terraform, with automatic deny-policy enforcement and Access Analyzer validation — manual approval replaced by preventive control in code.
 - Architected **automated role distribution across thousands of AWS accounts** with nested CloudFormation StackSets orchestrated by Step Functions, bringing account onboarding to zero manual intervention.
 - Structured a **CTEM program** and migrated enterprise vulnerability management onto a single global platform — the first consolidated view of the group's attack surface.
 - Built the **security foundation for two new cloud providers** from the ground up — landing zones, IAM baseline, network controls — without carving an exception into the security standard.
@@ -36,6 +42,8 @@ A technical series on identity, authorization, and the security of non-human ide
 - NHI governance is a **lifecycle**, not a product you buy
 - Build-time and runtime are **not the same control** for an autonomous agent
 - **Revocation is an anti-pattern** — it is the cleanup you pay for having no lifecycle
+
+The articles are [on LinkedIn](https://www.linkedin.com/in/yuri-braz/recent-activity/articles/) (in Portuguese).
 
 ## Credentials
 
@@ -78,10 +86,13 @@ A technical series on identity, authorization, and the security of non-human ide
 
 A amplitude é o ponto, não um acidente. Arquitetura de segurança que se sustenta é escrita por quem já foi dono de cada camada que ela precisa costurar.
 
+Hoje respondo pela arquitetura de segurança: consultoria a projetos e padrões que outros times reaproveitam. A maior parte do que chega à minha mesa envolve agentes de IA, MCP e identidades não humanas.
+
 **Tese de trabalho:** à medida que a operação de segurança é automatizada por IA, o valor migra para arquitetura, julgamento e comunicação estratégica de risco — as três coisas que nenhum pipeline substitui.
 
 ### Onde atuo
 
+- **Segurança de agentes de IA e MCP** — identidade do agente · delegação por token exchange (OAuth 2.0) · autorização como código · contenção de injeção de prompt · risco em jornadas conduzidas por agentes
 - **Arquitetura e governança** — arquiteturas de referência · threat modeling (STRIDE) · Zero Trust (NIST 800-207) · ISO 27001 · NIST CSF · MITRE ATT&CK · arc42 · ATAM
 - **Segurança em nuvem** — AWS · Azure · GCP · OCI · Huawei Cloud · landing zones seguras · CSPM · CIEM · SCPs · governança multicloud
 - **Identidade e acesso** — IAM · governança de identidades não humanas (NHI) · least privilege · permission boundaries · OIDC / OAuth 2.0 · identidade de workload (SPIFFE/SPIRE)
@@ -91,7 +102,10 @@ A amplitude é o ponto, não um acidente. Arquitetura de segurança que se suste
 
 ### Trabalhos selecionados
 
-- Lidero a squad da **plataforma centralizada de governança de IAM em nuvem** sobre um parque AWS multi-conta: as squads criam suas próprias roles e políticas via Terraform, com deny-policy automática e validação por Access Analyzer — aprovação manual substituída por controle preventivo em código.
+- Elaborei a **arquitetura de referência e o blueprint de identidades para agentes** e defino os requisitos de segurança de agentes de IA e servidores MCP: o agente age em nome de alguém sem herdar poder demais.
+- Estruturei a **taxonomia que liga arquitetura de referência, padrão, requisito e baseline**, com validação em pipeline, para que toda regra tenha origem verificável.
+- Criei uma **skill que leva padrões de segurança a agentes de código** e faço mentoria de arquitetos de segurança.
+- Liderei a squad da **plataforma centralizada de governança de IAM em nuvem** sobre um parque AWS multi-conta: as squads criam suas próprias roles e políticas via Terraform, com deny-policy automática e validação por Access Analyzer — aprovação manual substituída por controle preventivo em código.
 - Arquitetei a **distribuição automatizada de roles por milhares de contas AWS** com StackSets aninhados orquestrados por Step Functions, levando o onboarding de conta a zero intervenção manual.
 - Estruturei o programa de **CTEM** e migrei a gestão corporativa de vulnerabilidades para uma plataforma única global — a primeira visão consolidada da superfície de ataque do grupo.
 - Construí a **fundação de segurança de dois novos provedores de nuvem** do zero — landing zones, baseline de IAM, controles de rede — sem abrir exceção no padrão de segurança.
@@ -106,6 +120,8 @@ Série técnica sobre identidade, autorização e segurança de NHIs e agentes d
 - Governança de NHI é **ciclo de vida**, não um produto que se compra
 - Build e runtime **não são o mesmo controle** para um agente autônomo
 - **Revogação é um anti-padrão** — é a limpeza que se paga por não ter ciclo de vida
+
+Os artigos estão [no LinkedIn](https://www.linkedin.com/in/yuri-braz/recent-activity/articles/).
 
 ### Credenciais
 
