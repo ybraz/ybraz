@@ -49,7 +49,7 @@ The articles are [on LinkedIn](https://www.linkedin.com/in/yuri-braz/recent-acti
 
 - **CISSP** — ISC² · **PMP** — PMI
 - **Subject Matter Expert, ISC² (2024)** — invited to review and develop items for global certification exams, including the CISSP
-- Post-graduate specialization, **Machine Learning Engineering** (FIAP) · MBA, **Project Management** (FGV)
+- Post-graduate specialization, **Machine Learning Engineering** (FIAP, coursework completed in 2025) · MBA, **Project Management** (FGV)
 
 ## Stack
 
@@ -127,7 +127,7 @@ Os artigos estão [no LinkedIn](https://www.linkedin.com/in/yuri-braz/recent-act
 
 - **CISSP** — ISC² · **PMP** — PMI
 - **Subject Matter Expert da ISC² (2024)** — convidado para revisar e desenvolver itens de exames globais de certificação, incluindo o CISSP
-- Pós-graduação em **Engenharia de Machine Learning** (FIAP) · MBA em **Gestão de Projetos** (FGV)
+- Pós-graduação em **Engenharia de Machine Learning** (FIAP, disciplinas concluídas em 2025) · MBA em **Gestão de Projetos** (FGV)
 
 ### Onde me encontrar
 
