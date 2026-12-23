@@ -1,6 +1,6 @@
 # Yuri Braz
 
-**Security Architect** · CISSP · CRISC · PMP · ISC² Subject Matter Expert
+**Security Architect** · CISSP · PMP · ISC² Subject Matter Expert
 
 > I design security architecture at banking scale. What I'm actually good at is seeing the whole system — not the control of the moment.
 
@@ -39,7 +39,7 @@ A technical series on identity, authorization, and the security of non-human ide
 
 ## Credentials
 
-- **CISSP** — ISC² · **CRISC** — ISACA · **PMP** — PMI
+- **CISSP** — ISC² · **PMP** — PMI
 - **Subject Matter Expert, ISC²** — invited to review and develop items for global certification exams, including the CISSP
 - Post-graduate specialization, **Machine Learning Engineering** (FIAP) · MBA, **Project Management** (FGV)
 
@@ -109,7 +109,7 @@ Série técnica sobre identidade, autorização e segurança de NHIs e agentes d
 
 ### Credenciais
 
-- **CISSP** — ISC² · **CRISC** — ISACA · **PMP** — PMI
+- **CISSP** — ISC² · **PMP** — PMI
 - **Subject Matter Expert da ISC²** — convidado para revisar e desenvolver itens de exames globais de certificação, incluindo o CISSP
 - Pós-graduação em **Engenharia de Machine Learning** (FIAP) · MBA em **Gestão de Projetos** (FGV)
 
