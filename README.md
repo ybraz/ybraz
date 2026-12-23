@@ -58,7 +58,7 @@ A technical series on identity, authorization, and the security of non-human ide
 
 ## Elsewhere
 
-- **Site** — [ybraz.com](https://ybraz.com)
+- **Site** — [ybraz.github.io](https://ybraz.github.io)
 - **LinkedIn** — [in/yuri-braz](https://www.linkedin.com/in/yuri-braz/)
 - **E-mail** — ybraz@proton.me
 - **GPG** — `0201 F836 1EDD 3162 C7C0 68A6 C73F 60AA 26B6 FF75`
@@ -115,7 +115,7 @@ Série técnica sobre identidade, autorização e segurança de NHIs e agentes d
 
 ### Onde me encontrar
 
-- **Site** — [ybraz.com](https://ybraz.com)
+- **Site** — [ybraz.github.io](https://ybraz.github.io)
 - **LinkedIn** — [in/yuri-braz](https://www.linkedin.com/in/yuri-braz/)
 - **E-mail** — ybraz@proton.me
 - **GPG** — `0201 F836 1EDD 3162 C7C0 68A6 C73F 60AA 26B6 FF75`
