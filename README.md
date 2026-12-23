@@ -27,7 +27,7 @@ Today I am responsible for security architecture: I advise projects and write th
 - Authored a **reference architecture and blueprint for agent identities**, and define the security requirements for AI agents and MCP servers: the agent acts on someone's behalf without inheriting too much power.
 - Structured a **taxonomy linking reference architecture, standard, requirement and baseline**, validated in the pipeline, so every rule has a verifiable origin.
 - Built a **skill that brings security standards to coding agents**, and mentor security architects.
-- Led the squad behind a **centralized cloud IAM governance platform** over a multi-account AWS estate: squads create their own roles and policies through Terraform, with automatic deny-policy enforcement and Access Analyzer validation — manual approval replaced by preventive control in code.
+- Technical leadership of the squad behind a **centralized cloud IAM governance platform** over a multi-account AWS estate: squads create their own roles and policies through Terraform, with automatic deny-policy enforcement and Access Analyzer validation — manual approval replaced by preventive control in code.
 - Architected **automated role distribution across thousands of AWS accounts** with nested CloudFormation StackSets orchestrated by Step Functions, bringing account onboarding to zero manual intervention.
 - Structured a **CTEM program** and migrated enterprise vulnerability management onto a single global platform — the first consolidated view of the group's attack surface.
 - Built the **security foundation for two new cloud providers** from the ground up — landing zones, IAM baseline, network controls — without carving an exception into the security standard.
@@ -105,7 +105,7 @@ Hoje respondo pela arquitetura de segurança: consultoria a projetos e padrões 
 - Elaborei a **arquitetura de referência e o blueprint de identidades para agentes** e defino os requisitos de segurança de agentes de IA e servidores MCP: o agente age em nome de alguém sem herdar poder demais.
 - Estruturei a **taxonomia que liga arquitetura de referência, padrão, requisito e baseline**, com validação em pipeline, para que toda regra tenha origem verificável.
 - Criei uma **skill que leva padrões de segurança a agentes de código** e faço mentoria de arquitetos de segurança.
-- Liderei a squad da **plataforma centralizada de governança de IAM em nuvem** sobre um parque AWS multi-conta: as squads criam suas próprias roles e políticas via Terraform, com deny-policy automática e validação por Access Analyzer — aprovação manual substituída por controle preventivo em código.
+- Liderança técnica da squad da **plataforma centralizada de governança de IAM em nuvem** sobre um parque AWS multi-conta: as squads criam suas próprias roles e políticas via Terraform, com deny-policy automática e validação por Access Analyzer — aprovação manual substituída por controle preventivo em código.
 - Arquitetei a **distribuição automatizada de roles por milhares de contas AWS** com StackSets aninhados orquestrados por Step Functions, levando o onboarding de conta a zero intervenção manual.
 - Estruturei o programa de **CTEM** e migrei a gestão corporativa de vulnerabilidades para uma plataforma única global — a primeira visão consolidada da superfície de ataque do grupo.
 - Construí a **fundação de segurança de dois novos provedores de nuvem** do zero — landing zones, baseline de IAM, controles de rede — sem abrir exceção no padrão de segurança.
